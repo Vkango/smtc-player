@@ -1,0 +1,18 @@
+[package]
+name = "smtc-player"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "smtc_player"
+path = "src/lib.rs"
+
+[dependencies]
+windows = { version = "0.58", features = [
+    "Foundation",
+    "Media",
+    "Media_Playback",
+    "Storage",
+    "Storage_FileProperties",
+    "Storage_Streams",
+] }
