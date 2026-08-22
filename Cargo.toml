@@ -2,6 +2,13 @@
 name = "smtc-player"
 version = "0.1.0"
 edition = "2024"
+description = "Rust bindings for Windows System Media Transport Controls (SMTC)"
+license = "MIT"
+repository = "https://github.com/Vkango/smtc-player"
+homepage = "https://github.com/Vkango/smtc-player"
+readme = "README.md"
+categories = ["api-bindings", "os::windows-apis"]
+keywords = ["smtc", "media", "windows", "playback", "controls"]
 
 [lib]
 name = "smtc_player"
